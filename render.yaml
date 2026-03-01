@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bitespeed-identity-api
+    env: docker
+    region: frankfurt
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: DATABASE_URL
+        value: sqlite:///./bitespeed.db
